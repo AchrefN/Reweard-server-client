@@ -1,0 +1,36 @@
+{
+  "name": "joker-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "hacker-of-the-multiverse": "npm install xxx --force",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.4",
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "gridfs-stream": "^1.1.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^5.9.1",
+    "mongoose": "^8.10.0",
+    "multer": "^1.4.5-lts.1",
+    "multer-gridfs-storage": "^5.0.2",
+    "nodemailer": "^7.0.6",
+    "nodemon": "^3.1.10",
+    "ra-expressjs-mongodb-scaffold": "^1.0.0",
+    "react-router-dom": "^6.21.1",
+    "socket.io": "^4.7.4",
+    "validator": "^13.11.0",
+    "xxx": "^0.0.1"
+  }
+}
